@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "223549500335",
+    "project_id": "my-app-amitstore",
+    "storage_bucket": "my-app-amitstore.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223549500335:android:3ecdd0ac1b72e4beea9d5a",
+        "android_client_info": {
+          "package_name": "com.example.my_app_store2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC__e1PNBEdYcm9uP8f3e9iWaZ4IKJ94DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223549500335:android:cb52febe22ce0500ea9d5a",
+        "android_client_info": {
+          "package_name": "com.example.myappl_amitstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC__e1PNBEdYcm9uP8f3e9iWaZ4IKJ94DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
